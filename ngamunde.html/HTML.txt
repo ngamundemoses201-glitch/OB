@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OB-Online Book Platform</title>
+    <link rel="stylesheet"href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>OB (Online Book)</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to OB</h2>
+        <p>Your platform to access books anytime, anywhere.</p>
+        <a href="books.html" class="btn">Browse Books</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 OB Platform | Designed for Students</p>
+    </footer>
+</body>
+</html>
